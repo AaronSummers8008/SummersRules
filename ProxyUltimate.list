@@ -2,6 +2,23 @@
 # AUTHOR: AaronSummers8008
 
 # NAME: Direct
+#-----------------Antigravity-----------------↓
+  # Antigravity & Google AI 专用域名
+  - DOMAIN-SUFFIX,generativelanguage.googleapis.com,US
+  - DOMAIN-SUFFIX,cloudaicompanion.googleapis.com,US
+  - DOMAIN-SUFFIX,deepmind.com,US
+  - DOMAIN-SUFFIX,deepmind.google,US
+  
+  # Google 核心服务与 API
+  - DOMAIN-SUFFIX,googleapis.com,US
+  - DOMAIN-SUFFIX,google.com,US
+  - DOMAIN-SUFFIX,googleusercontent.com,US
+  - DOMAIN-SUFFIX,gstatic.com,US
+  - DOMAIN-KEYWORD,google,US
+#-----------------Antigravity-----------------↑
+  
+  # 如果你的客户端支持 GeoSite，也可以直接引用：
+  # - GEOSITE,google,PROXY
 #-----------------Apple-----------------↓
 HOST-SUFFIX,buy.itunes.apple.com,DIRECT
 HOST-SUFFIX,buy.itunes.apple.com,DIRECT
