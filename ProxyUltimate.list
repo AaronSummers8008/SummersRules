@@ -208,8 +208,11 @@ HOST-KEYWORD,notion,PROXY
 
 #-----------------机场-----------------↓
 HOST-KEYWORD,y-too,PROXY
+HOST-KEYWORD,youtulink,PROXY
+HOST-SUFFIX,youtu0.com,PROXY
 HOST-KEYWORD,oxycontin,PROXY
 HOST-SUFFIX,paofu.cloud,PROXY
+HOST-SUFFIX,config-sync.com,PROXY
 HOST-KEYWORD,一元机场,PROXY
 #-----------------机场-----------------↑
 
