@@ -1,26 +1,52 @@
 # STORAGE: https://github.com/blackmatrix7/ios_rule_script/tree/master/rule/QuantumultX
 # AUTHOR: AaronSummers8008
 
-# NAME: Direct
 #-----------------Antigravity-----------------↓
-  # Antigravity & Google AI 专用域名
-  - DOMAIN-SUFFIX,generativelanguage.googleapis.com,US
-  - DOMAIN-SUFFIX,cloudaicompanion.googleapis.com,US
-  - DOMAIN-SUFFIX,deepmind.com,US
-  - DOMAIN-SUFFIX,deepmind.google,US
-  
-  # Google 核心服务与 API
-  - DOMAIN-SUFFIX,googleapis.com,US
-  - DOMAIN-SUFFIX,google.com,US
-  - DOMAIN-SUFFIX,googleusercontent.com,US
-  - DOMAIN-SUFFIX,gstatic.com,US
-  - DOMAIN-KEYWORD,google,US
+# Antigravity & Google AI 专用域名（须放在下方 Google 板块之前）
+HOST-SUFFIX,generativelanguage.googleapis.com,US
+HOST-SUFFIX,cloudaicompanion.googleapis.com,US
+HOST-SUFFIX,deepmind.com,US
+HOST-SUFFIX,deepmind.google,US
 #-----------------Antigravity-----------------↑
-  
-  # 如果你的客户端支持 GeoSite，也可以直接引用：
-  # - GEOSITE,google,PROXY
+
+#-----------------OpenAI-----------------↓
+HOST-SUFFIX,ai.com,US
+HOST-SUFFIX,chatgpt.com,US
+HOST-SUFFIX,openai.com,US
+HOST-KEYWORD,openai,US
+
+# OpenAI 登录 / 验证 / 客服 / 支付依赖
+HOST-SUFFIX,auth0.com,US
+HOST-SUFFIX,challenges.cloudflare.com,US
+HOST-SUFFIX,client-api.arkoselabs.com,US
+HOST-SUFFIX,events.statsigapi.net,US
+HOST-SUFFIX,featuregates.org,US
+HOST-SUFFIX,identrust.com,US
+HOST-SUFFIX,intercom.io,US
+HOST-SUFFIX,intercomcdn.com,US
+HOST-SUFFIX,openaiapi-site.azureedge.net,US
+HOST-SUFFIX,sentry.io,US
+HOST-SUFFIX,stripe.com,US
+#-----------------OpenAI-----------------↑
+
+#-----------------Grok-----------------↓
+HOST-SUFFIX,grok.com,PROXY
+#-----------------Grok-----------------↑
+
+#-----------------Google-----------------↓
+HOST-SUFFIX,google.com,PROXY
+HOST-SUFFIX,googleapis.com,PROXY
+HOST-SUFFIX,googleusercontent.com,PROXY
+HOST-SUFFIX,gstatic.com,PROXY
+HOST-KEYWORD,gmail,PROXY
+HOST-KEYWORD,goog,PROXY
+HOST-KEYWORD,google,PROXY
+
+# 如果你的客户端支持 GeoSite，也可以直接引用：
+# - GEOSITE,google,PROXY
+#-----------------Google-----------------↑
+
 #-----------------Apple-----------------↓
-HOST-SUFFIX,buy.itunes.apple.com,DIRECT
 HOST-SUFFIX,buy.itunes.apple.com,DIRECT
 HOST-SUFFIX,sylvan.apple.com,PROXY
 #-----------------Apple-----------------↑
@@ -29,30 +55,38 @@ HOST-SUFFIX,sylvan.apple.com,PROXY
 HOST-KEYWORD,interactivebrokers,PROXY
 #-----------------Finance-----------------↑
 
+#-----------------Crypto-----------------↓
+HOST-KEYWORD,binance,PROXY
+HOST-KEYWORD,bnbstatic,PROXY
+HOST-KEYWORD,bntrace,PROXY
+HOST-SUFFIX,mirror.xyz,PROXY
+#-----------------Crypto-----------------↑
+
 #-----------------Shopping-----------------↓
 HOST-KEYWORD,amazon,PROXY
 #-----------------Shopping-----------------↑
 
 #-----------------微信-----------------↓
-HOST-KEYWORD,weixin,DIRECT
-HOST,dl.DIRECT.com,DIRECT
-HOST,sgfindershort.DIRECT.com,DIRECT
-HOST,sgilinkshort.DIRECT.com,DIRECT
-HOST,sglong.DIRECT.com,DIRECT
-HOST,sgminorshort.DIRECT.com,DIRECT
-HOST,sgquic.DIRECT.com,DIRECT
-HOST,sgshort.DIRECT.com,DIRECT
-HOST,tencentmap.DIRECT.com,DIRECT
+HOST,dl.wechat.com,DIRECT
+HOST,sgaxshort.wechat.com,DIRECT
+HOST,sgfindershort.wechat.com,DIRECT
+HOST,sgilinkshort.wechat.com,DIRECT
+HOST,sglong.wechat.com,DIRECT
+HOST,sgminorshort.wechat.com,DIRECT
+HOST,sgquic.wechat.com,DIRECT
+HOST,sgshort.wechat.com,DIRECT
+HOST,tencentmap.wechat.com,DIRECT
 HOST-SUFFIX,qlogo.cn,DIRECT
 HOST-SUFFIX,qpic.cn,DIRECT
-HOST-SUFFIX,serviceDIRECT.com,DIRECT
+HOST-SUFFIX,servicewechat.com,DIRECT
 HOST-SUFFIX,tenpay.com,DIRECT
-HOST-SUFFIX,DIRECT.com,DIRECT
-HOST-SUFFIX,DIRECTlegal.net,DIRECT
-HOST-SUFFIX,DIRECTpay.com,DIRECT
+HOST-SUFFIX,wechat.com,DIRECT
+HOST-SUFFIX,wechatlegal.net,DIRECT
+HOST-SUFFIX,wechatpay.com,DIRECT
 HOST-SUFFIX,wxapp.tc.qq.com,DIRECT
+HOST-KEYWORD,weixin,DIRECT
 USER-AGENT,MicroMessenger*,DIRECT
-USER-AGENT,DIRECT*,DIRECT
+USER-AGENT,WeChat*,DIRECT
 IP-CIDR,101.32.104.4/32,DIRECT
 IP-CIDR,101.32.104.41/32,DIRECT
 IP-CIDR,101.32.104.56/32,DIRECT
@@ -65,17 +99,119 @@ IP-CIDR,129.226.3.47/32,DIRECT
 IP-CIDR,162.62.163.63/32,DIRECT
 #-----------------微信-----------------↑
 
+#-----------------Telegram-----------------↓
+HOST-SUFFIX,comments.app,PROXY
+HOST-SUFFIX,contest.com,PROXY
+HOST-SUFFIX,graph.org,PROXY
+HOST-SUFFIX,mbrx.app,PROXY
+HOST-SUFFIX,quiz.directory,PROXY
+HOST-SUFFIX,stel.com,PROXY
+HOST-SUFFIX,t.me,PROXY
+HOST-SUFFIX,tdesktop.com,PROXY
+HOST-SUFFIX,telega.one,PROXY
+HOST-SUFFIX,telegra.ph,PROXY
+HOST-SUFFIX,telegram-cdn.org,PROXY
+HOST-SUFFIX,telegram.dog,PROXY
+HOST-SUFFIX,telegram.me,PROXY
+HOST-SUFFIX,telegram.org,PROXY
+HOST-SUFFIX,telegram.space,PROXY
+HOST-SUFFIX,telegramdownload.com,PROXY
+HOST-SUFFIX,telesco.pe,PROXY
+HOST-SUFFIX,tg.dev,PROXY
+HOST-SUFFIX,tx.me,PROXY
+HOST-SUFFIX,usercontent.dev,PROXY
+HOST-KEYWORD,nicegram,PROXY
+HOST-KEYWORD,telegram,PROXY
+IP-CIDR,109.239.140.0/24,PROXY
+IP-CIDR,149.154.160.0/20,PROXY
+IP-CIDR,5.28.195.163/32,PROXY
+IP-CIDR,5.28.195.205/32,PROXY
+IP-CIDR,5.28.195.37/32,PROXY
+IP-CIDR,91.108.0.0/16,PROXY
+IP6-CIDR,2001:67c:4e8::/48,PROXY
+IP6-CIDR,2001:b28:f23c::/47,PROXY
+IP6-CIDR,2001:b28:f23f::/48,PROXY
+IP6-CIDR,2a0a:f280::/32,PROXY
+IP-ASN,211157,PROXY
+IP-ASN,44907,PROXY
+IP-ASN,59930,PROXY
+IP-ASN,62014,PROXY
+IP-ASN,62041,PROXY
+#-----------------Telegram-----------------↑
 
+#-----------------Twitter-----------------↓
+HOST-SUFFIX,ads-twitter.com,PROXY
+HOST-SUFFIX,cms-twdigitalassets.com,PROXY
+HOST-SUFFIX,periscope.tv,PROXY
+HOST-SUFFIX,pscp.tv,PROXY
+HOST-SUFFIX,t.co,PROXY
+HOST-SUFFIX,tellapart.com,PROXY
+HOST-SUFFIX,tweetdeck.com,PROXY
+HOST-SUFFIX,twimg.co,PROXY
+HOST-SUFFIX,twimg.com,PROXY
+HOST-SUFFIX,twimg.org,PROXY
+HOST-SUFFIX,twitpic.com,PROXY
+HOST-SUFFIX,twitter.biz,PROXY
+HOST-SUFFIX,twitter.com,PROXY
+HOST-SUFFIX,twitter.jp,PROXY
+HOST-SUFFIX,twittercommunity.com,PROXY
+HOST-SUFFIX,twitterflightschool.com,PROXY
+HOST-SUFFIX,twitterinc.com,PROXY
+HOST-SUFFIX,twitteroauth.com,PROXY
+HOST-SUFFIX,twitterstat.us,PROXY
+HOST-SUFFIX,twtrdns.net,PROXY
+HOST-SUFFIX,twttr.com,PROXY
+HOST-SUFFIX,twttr.net,PROXY
+HOST-SUFFIX,twvid.com,PROXY
+HOST-SUFFIX,vine.co,PROXY
+HOST-SUFFIX,x.com,PROXY
+HOST-KEYWORD,twimg,PROXY
+HOST-KEYWORD,twitter,PROXY
+IP-CIDR,192.133.76.0/22,PROXY
+IP-CIDR,199.16.156.0/22,PROXY
+IP-CIDR,199.59.148.0/22,PROXY
+IP-CIDR,199.96.56.0/21,PROXY
+IP-CIDR,202.160.128.0/22,PROXY
+IP-CIDR,209.237.192.0/19,PROXY
+IP-CIDR,69.195.160.0/19,PROXY
+#-----------------Twitter-----------------↑
 
-#-----------------Information-----------------↓
-HOST-KEYWORD,wikipedia,PROXY
-HOST-KEYWORD,bntrace,PROXY
-HOST-KEYWORD,bnbstatic,PROXY
-HOST-KEYWORD,gmail,PROXY
+#-----------------Media-----------------↓
+# YouTube
+HOST-KEYWORD,youtube,PROXY
+HOST-KEYWORD,ytimg.com,PROXY
+HOST-KEYWORD,yt3,PROXY
+HOST-KEYWORD,ggpht,PROXY
+
+# Meta (Facebook / Instagram)
+HOST-KEYWORD,facebook,PROXY
 HOST-KEYWORD,fbcdn,PROXY
-HOST-SUFFIX,mirror.xyz,PROXY
-#-----------------Information-----------------↑
+HOST-KEYWORD,ins,PROXY
+HOST-KEYWORD,meta,PROXY
 
+# 其他社交与创作者平台
+HOST-KEYWORD,tiktok,US
+HOST-KEYWORD,reddit,US
+HOST-KEYWORD,discord,PROXY
+HOST-KEYWORD,pixiv,JP
+#-----------------Media-----------------↑
+
+#-----------------Games-----------------↓
+HOST-KEYWORD,steam,PROXY
+#-----------------Games-----------------↑
+
+#-----------------Tools-----------------↓
+HOST-KEYWORD,github,PROXY
+HOST-KEYWORD,gitbook,PROXY
+HOST-KEYWORD,notion,PROXY
+#-----------------Tools-----------------↑
+
+#-----------------机场-----------------↓
+HOST-KEYWORD,y-too,PROXY
+HOST-KEYWORD,oxycontin,PROXY
+HOST-SUFFIX,paofu.cloud,PROXY
+HOST-KEYWORD,一元机场,PROXY
+#-----------------机场-----------------↑
 
 #-----------------🔞Pornsite-----------------↓
 HOST-SUFFIX,pornhub.com,US
@@ -123,150 +259,12 @@ HOST-KEYWORD,chaturbate,PROXY
 HOST-KEYWORD,fanza,PROXY
 HOST-KEYWORD,wnacg,PROXY
 HOST-KEYWORD,r18.clickme,PROXY
+#-----------------🔞Pornsite-----------------↑
 
-
-
-
-#-----------------Pornsite-----------------↑
-
-# NAME: Games
-HOST-KEYWORD,steam,PROXY
-
-# NAME: Media
-HOST-KEYWORD,youtube,PROXY
-HOST-KEYWORD,ins,PROXY
-HOST-KEYWORD,facebook,PROXY
-HOST-KEYWORD,meta,PROXY
-HOST-KEYWORD,ytimg.com,PROXY
-HOST-KEYWORD,yt3,PROXY
-HOST-KEYWORD,ggpht,PROXY
-HOST-KEYWORD,goog,PROXY
-HOST-KEYWORD,google,PROXY
-HOST-KEYWORD,telegram,PROXY
-HOST-KEYWORD,tiktok,US
-HOST-KEYWORD,reddit,US
-HOST-KEYWORD,pixiv,JP
-HOST-KEYWORD,yandex,PROXY
-
-HOST-KEYWORD,twitter,PROXY
-HOST-KEYWORD,twimg,PROXY
-HOST-SUFFIX,ads-PROXY.com,PROXY
-HOST-SUFFIX,cms-twdigitalassets.com,PROXY
-HOST-SUFFIX,periscope.tv,PROXY
-HOST-SUFFIX,pscp.tv,PROXY
-HOST-SUFFIX,t.co,PROXY
-HOST-SUFFIX,tellapart.com,PROXY
-HOST-SUFFIX,tweetdeck.com,PROXY
-HOST-KEYWORD,twimg,PROXY
-HOST-SUFFIX,twitpic.com,PROXY
-HOST-SUFFIX,PROXY.biz,PROXY
-HOST-SUFFIX,PROXY.com,PROXY
-HOST-SUFFIX,PROXY.jp,PROXY
-HOST-SUFFIX,PROXYcommunity.com,PROXY
-HOST-SUFFIX,PROXYflightschool.com,PROXY
-HOST-SUFFIX,PROXYinc.com,PROXY
-HOST-SUFFIX,PROXYoauth.com,PROXY
-HOST-SUFFIX,PROXYstat.us,PROXY
-HOST-SUFFIX,twtrdns.net,PROXY
-HOST-SUFFIX,twttr.com,PROXY
-HOST-SUFFIX,twttr.net,PROXY
-HOST-SUFFIX,twvid.com,PROXY
-HOST-SUFFIX,vine.co,PROXY
-HOST-KEYWORD,PROXY,PROXY
-IP-CIDR,192.133.76.0/22,PROXY
-IP-CIDR,199.16.156.0/22,PROXY
-IP-CIDR,199.59.148.0/22,PROXY
-IP-CIDR,199.96.56.0/21,PROXY
-IP-CIDR,202.160.128.0/22,PROXY
-IP-CIDR,209.237.192.0/19,PROXY
-IP-CIDR,69.195.160.0/19,PROXY
-DOMAIN,dl.wechat.com,DIRECT
-DOMAIN,sglong.wechat.com,DIRECT
-DOMAIN,sgminorshort.wechat.com,DIRECT
-DOMAIN,sgshort.wechat.com,DIRECT
-DOMAIN,sgaxshort.wechat.com,DIRECT
-DOMAIN,sgfindershort.wechat.com,DIRECT
-DOMAIN,tencentmap.wechat.com,DIRECT
-IP-CIDR,101.32.104.4/32,DIRECT
-IP-CIDR,101.32.104.41/32,DIRECT
-IP-CIDR,101.32.104.56/32,DIRECT
-IP-CIDR,101.32.118.25/32,DIRECT
-IP-CIDR,101.32.133.16/32,DIRECT
-IP-CIDR,101.32.133.53/32,DIRECT
-IP-CIDR,101.32.133.209/32,DIRECT
-IP-CIDR,129.226.3.47/32,DIRECT
-IP-CIDR,129.226.107.244/32,DIRECT
-
-
-
-
-
-# NAME: Tools
-HOST-KEYWORD,binance,PROXY
-HOST-KEYWORD,github,PROXY
-HOST-KEYWORD,gitbook,PROXY
-HOST-KEYWORD,y-too,PROXY
-HOST-KEYWORD,oxycontin,PROXY
-HOST-SUFFIX,paofu.cloud,PROXY
-HOST-SUFFIX,v2ex.com,PROXY
+#-----------------Information-----------------↓
+# 含 wiki 宽泛关键字，须放在 🔞Pornsite 之后（避免抢先匹配 av-wiki.net）
+HOST-KEYWORD,wikipedia,PROXY
 HOST-KEYWORD,wiki,PROXY
-HOST-KEYWORD,discord,PROXY
-HOST-KEYWORD,notion,PROXY
-HOST-KEYWORD,一元机场,PROXY
-
-#-----------------OpenAI-----------------↓
-DOMAIN-KEYWORD,openai,US
-DOMAIN-SUFFIX,chatgpt.com,US
-DOMAIN-SUFFIX,ai.com,US
-DOMAIN-SUFFIX,auth0.com,US
-DOMAIN-SUFFIX,challenges.cloudflare.com,US
-DOMAIN-SUFFIX,client-api.arkoselabs.com,US
-DOMAIN-SUFFIX,events.statsigapi.net,US
-DOMAIN-SUFFIX,featuregates.org,US
-DOMAIN-SUFFIX,identrust.com,US
-DOMAIN-SUFFIX,intercom.io,US
-DOMAIN-SUFFIX,intercomcdn.com,US
-DOMAIN-SUFFIX,openai.com,US
-DOMAIN-SUFFIX,openaiapi-site.azureedge.net,US
-DOMAIN-SUFFIX,sentry.io,US
-DOMAIN-SUFFIX,stripe.com,US
-#-----------------OpenAI-----------------↑
-
-#-----------------Telegram-----------------↓
-HOST-SUFFIX,comments.app,PROXY
-HOST-SUFFIX,contest.com,PROXY
-HOST-SUFFIX,graph.org,PROXY
-HOST-SUFFIX,mbrx.app,PROXY
-HOST-SUFFIX,quiz.directory,PROXY
-HOST-SUFFIX,stel.com,PROXY
-HOST-SUFFIX,t.me,PROXY
-HOST-SUFFIX,tdesktop.com,PROXY
-HOST-SUFFIX,telega.one,PROXY
-HOST-SUFFIX,telegra.ph,PROXY
-HOST-SUFFIX,telegram-cdn.org,PROXY
-HOST-SUFFIX,telegram.dog,PROXY
-HOST-SUFFIX,telegram.me,PROXY
-HOST-SUFFIX,telegram.org,PROXY
-HOST-SUFFIX,telegram.space,PROXY
-HOST-SUFFIX,telegramdownload.com,PROXY
-HOST-SUFFIX,telesco.pe,PROXY
-HOST-SUFFIX,tg.dev,PROXY
-HOST-SUFFIX,tx.me,PROXY
-HOST-SUFFIX,usercontent.dev,PROXY
-HOST-KEYWORD,nicegram,PROXY
-IP-CIDR,109.239.140.0/24,PROXY
-IP-CIDR,149.154.160.0/20,PROXY
-IP-CIDR,5.28.195.163/32,PROXY
-IP-CIDR,5.28.195.205/32,PROXY
-IP-CIDR,5.28.195.37/32,PROXY
-IP-CIDR,91.108.0.0/16,PROXY
-IP6-CIDR,2001:67c:4e8::/48,PROXY
-IP6-CIDR,2001:b28:f23c::/47,PROXY
-IP6-CIDR,2001:b28:f23f::/48,PROXY
-IP6-CIDR,2a0a:f280::/32,PROXY
-IP-ASN,211157,PROXY
-IP-ASN,44907,PROXY
-IP-ASN,59930,PROXY
-IP-ASN,62014,PROXY
-IP-ASN,62041,PROXY
-#-----------------Telegram-----------------↑
+HOST-KEYWORD,yandex,PROXY
+HOST-SUFFIX,v2ex.com,PROXY
+#-----------------Information-----------------↑
