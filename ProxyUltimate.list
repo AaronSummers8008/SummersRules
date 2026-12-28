@@ -99,6 +99,20 @@ IP-CIDR,129.226.3.47/32,DIRECT
 IP-CIDR,162.62.163.63/32,DIRECT
 #-----------------微信-----------------↑
 
+#-----------------迅雷-----------------↓
+HOST-SUFFIX,xunlei.com,DIRECT
+HOST-SUFFIX,sandai.net,DIRECT
+HOST-SUFFIX,88cdn.com,DIRECT
+HOST-SUFFIX,xbase.cloud,DIRECT
+# [Quantumult X 不支持 PROCESS-NAME；Windows Clash/Mihomo 端已额外配置以下进程直连]
+# PROCESS-NAME,thunder.exe,DIRECT
+# PROCESS-NAME,Thunder.exe,DIRECT
+# PROCESS-NAME,DownloadSDKServer.exe,DIRECT
+# PROCESS-NAME,xllite.exe,DIRECT
+# PROCESS-NAME,XLServicePlatform.exe,DIRECT
+# PROCESS-NAME,XLLiveUD.exe,DIRECT
+#-----------------迅雷-----------------↑
+
 #-----------------Telegram-----------------↓
 HOST-SUFFIX,comments.app,PROXY
 HOST-SUFFIX,contest.com,PROXY
@@ -197,6 +211,33 @@ HOST-KEYWORD,pixiv,JP
 #-----------------Media-----------------↑
 
 #-----------------Games-----------------↓
+# Steam 国区下载 CDN 与国服直连（须放在下方 steam 关键词之前，避免被抢先走代理）
+HOST-SUFFIX,steambroadcast.akamaized.net,DIRECT
+HOST-SUFFIX,steamcdn-a.akamaihd.net,DIRECT
+HOST-SUFFIX,steamcommunity-a.akamaihd.net,DIRECT
+HOST-SUFFIX,steampipe.akamaized.net,DIRECT
+HOST-SUFFIX,steamstore-a.akamaihd.net,DIRECT
+HOST-SUFFIX,steamusercontent-a.akamaihd.net,DIRECT
+HOST-SUFFIX,steamuserimages-a.akamaihd.net,DIRECT
+HOST-SUFFIX,steamvideo-a.akamaihd.net,DIRECT
+HOST,steammobile.akamaized.net,DIRECT
+HOST-SUFFIX,steamchina.com,DIRECT
+HOST-SUFFIX,st.dl.bscstorage.net,DIRECT
+HOST-SUFFIX,st.dl.eccdnx.com,DIRECT
+HOST-SUFFIX,st.dl.pinyuncloud.com,DIRECT
+HOST-SUFFIX,steamcontent.tnkjmec.com,DIRECT
+HOST-SUFFIX,dl.steam.clngaa.com,DIRECT
+HOST-SUFFIX,dl.steam.ksyna.com,DIRECT
+HOST-SUFFIX,steampowered.com.8686c.com,DIRECT
+HOST-SUFFIX,steamstatic.com.8686c.com,DIRECT
+HOST-SUFFIX,wmsjsteam.com,DIRECT
+HOST-SUFFIX,csgo.wmsj.cn,DIRECT
+HOST-SUFFIX,dota2.wmsj.cn,DIRECT
+HOST,xz.pphimalayanrt.com,DIRECT
+HOST-SUFFIX,cm.steampowered.com,DIRECT
+HOST-SUFFIX,steamcontent.com,DIRECT
+HOST-SUFFIX,steamserver.net,DIRECT
+HOST-SUFFIX,steamusercontent.com,DIRECT
 HOST-KEYWORD,steam,PROXY
 #-----------------Games-----------------↑
 
@@ -214,6 +255,8 @@ HOST-KEYWORD,oxycontin,PROXY
 HOST-SUFFIX,paofu.cloud,PROXY
 HOST-SUFFIX,config-sync.com,PROXY
 HOST-KEYWORD,一元机场,PROXY
+# 一元机场 的 Punycode 编码（DNS / TLS SNI 实际传输的是 ASCII Punycode）
+HOST-KEYWORD,xn--4gq62f52gdss,PROXY
 #-----------------机场-----------------↑
 
 #-----------------🔞Pornsite-----------------↓
