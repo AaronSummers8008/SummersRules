@@ -113,6 +113,20 @@ HOST-SUFFIX,xbase.cloud,DIRECT
 # PROCESS-NAME,XLLiveUD.exe,DIRECT
 #-----------------迅雷-----------------↑
 
+#-----------------115-----------------↓
+# 115 业务与上传域名直连（参考 blackmatrix7/ios_rule_script 115.list；不加 PROCESS-NAME,115chrome.exe，避免影响浏览器访问外网）
+HOST-SUFFIX,115.com,DIRECT
+HOST-SUFFIX,115cdn.com,DIRECT
+HOST-SUFFIX,115cdn.net,DIRECT
+HOST-SUFFIX,115img.com,DIRECT
+HOST-SUFFIX,116cd.cn,DIRECT
+HOST-SUFFIX,116cd.com,DIRECT
+HOST-SUFFIX,116cd.net,DIRECT
+HOST-SUFFIX,anxia.com,DIRECT
+HOST-SUFFIX,sq.cc,DIRECT
+HOST-SUFFIX,oss-cn-shenzhen.aliyuncs.com,DIRECT
+#-----------------115-----------------↑
+
 #-----------------Telegram-----------------↓
 HOST-SUFFIX,comments.app,PROXY
 HOST-SUFFIX,contest.com,PROXY
