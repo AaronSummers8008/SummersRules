@@ -253,6 +253,26 @@ HOST-SUFFIX,steamcontent.com,DIRECT
 HOST-SUFFIX,steamserver.net,DIRECT
 HOST-SUFFIX,steamusercontent.com,DIRECT
 HOST-KEYWORD,steam,PROXY
+
+# Epic Games 商店、账号、反作弊与下载 CDN 直连（参考 blackmatrix7 Epic.list 及 v2fly epicgames；剔除公用客服 helpshift.com）
+HOST-SUFFIX,epicgames.com,DIRECT
+HOST-SUFFIX,epicgames.dev,DIRECT
+HOST-SUFFIX,epicgamescdn.com,DIRECT
+HOST-SUFFIX,unrealengine.com,DIRECT
+HOST-SUFFIX,unrealtournament.com,DIRECT
+HOST-SUFFIX,fortnite.com,DIRECT
+HOST-SUFFIX,eac-cdn.com,DIRECT
+HOST-SUFFIX,easy.ac,DIRECT
+HOST-SUFFIX,easyanticheat.net,DIRECT
+HOST-SUFFIX,battlebreakers.com,DIRECT
+HOST-SUFFIX,paragon.com,DIRECT
+HOST-SUFFIX,playparagon.com,DIRECT
+HOST-SUFFIX,roborecall.com,DIRECT
+HOST-SUFFIX,shadowcomplex.com,DIRECT
+HOST-SUFFIX,spyjinx.com,DIRECT
+HOST-SUFFIX,egdownload.fastly-edge.com,DIRECT
+HOST-SUFFIX,fortnite-vod.akamaized.net,DIRECT
+HOST-KEYWORD,epicgames-download,DIRECT
 #-----------------Games-----------------↑
 
 #-----------------Tools-----------------↓
