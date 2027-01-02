@@ -127,6 +127,58 @@ HOST-SUFFIX,sq.cc,DIRECT
 HOST-SUFFIX,oss-cn-shenzhen.aliyuncs.com,DIRECT
 #-----------------115-----------------↑
 
+#-----------------百度网盘-----------------↓
+# 百度网盘业务/CDN域名直连（参考 blackmatrix7 Baidu.list / China.list 及 v2fly baidu；剔除 cmd.exe 等通用进程名）
+HOST-SUFFIX,baidu.com,DIRECT
+HOST-SUFFIX,baidu.cn,DIRECT
+HOST-SUFFIX,baidu.com.cn,DIRECT
+HOST-SUFFIX,baidupan.com,DIRECT
+HOST-SUFFIX,baidupcs.com,DIRECT
+HOST-SUFFIX,baidupcs.cn,DIRECT
+HOST-SUFFIX,baidupcs.com.cn,DIRECT
+HOST-SUFFIX,baidupcs.net,DIRECT
+HOST-SUFFIX,baidubce.com,DIRECT
+HOST-SUFFIX,baidubce.cn,DIRECT
+HOST-SUFFIX,baiducontent.com,DIRECT
+HOST-SUFFIX,baidustatic.com,DIRECT
+HOST-SUFFIX,baiduyuncdn.com,DIRECT
+HOST-SUFFIX,baiduyuncdn.cn,DIRECT
+HOST-SUFFIX,baiduyuncdn.net,DIRECT
+HOST-SUFFIX,baiduyundns.com,DIRECT
+HOST-SUFFIX,baiduyundns.cn,DIRECT
+HOST-SUFFIX,baiduyundns.net,DIRECT
+HOST-SUFFIX,baidu-cdn.com,DIRECT
+HOST-SUFFIX,baidu-cdn.cn,DIRECT
+HOST-SUFFIX,baidu-cdn.net,DIRECT
+HOST-SUFFIX,bcebos.com,DIRECT
+HOST-SUFFIX,bdimg.com,DIRECT
+HOST-SUFFIX,bdstatic.com,DIRECT
+HOST-SUFFIX,bdstatic.cn,DIRECT
+HOST-SUFFIX,bdycdn.com,DIRECT
+HOST-SUFFIX,bdycdn.cn,DIRECT
+HOST-SUFFIX,bdycdn.net,DIRECT
+HOST-SUFFIX,bdydns.com,DIRECT
+HOST-SUFFIX,bdydns.cn,DIRECT
+HOST-SUFFIX,bdydns.net,DIRECT
+HOST-SUFFIX,shifen.com,DIRECT
+HOST-SUFFIX,wshifen.com,DIRECT
+HOST-SUFFIX,dlnel.com,DIRECT
+HOST-SUFFIX,dlnel.org,DIRECT
+HOST-SUFFIX,antpcdn.com,DIRECT
+# [Quantumult X 不支持 PROCESS-NAME；Windows Clash/Mihomo 端已额外配置以下进程直连]
+# PROCESS-NAME,BaiduNetdisk.exe,DIRECT
+# PROCESS-NAME,baidunetdiskhost.exe,DIRECT
+# PROCESS-NAME,BaiduNetdiskUnite.exe,DIRECT
+# PROCESS-NAME,BaiduNetdiskRender.exe,DIRECT
+# PROCESS-NAME,YunDetectService.exe,DIRECT
+# PROCESS-NAME,YunUtilityService.exe,DIRECT
+# PROCESS-NAME,BaiduNetdiskPlayerLaunch.exe,DIRECT
+# PROCESS-NAME,BaiduNetdiskImageViewer.exe,DIRECT
+# PROCESS-NAME,EntBaiduNetdiskImageViewer.exe,DIRECT
+# PROCESS-NAME,kernelUpdate.exe,DIRECT
+# PROCESS-NAME,autoDiagnoseUpdate.exe,DIRECT
+#-----------------百度网盘-----------------↑
+
 #-----------------Telegram-----------------↓
 HOST-SUFFIX,comments.app,PROXY
 HOST-SUFFIX,contest.com,PROXY
